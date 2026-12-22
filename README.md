@@ -10,7 +10,7 @@ Private apps, open data and libraries from Germany. Free, no accounts, no ads, n
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/shelf-library-dark.webp"><img src="img/shelf-library-light.webp" width="180" alt="Library with book covers"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/shelf-home-dark.webp"><img src="img/shelf-home-light.webp" width="180" alt="Home with the current book and the reading streak"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/shelf-listen-dark.webp"><img src="img/shelf-listen-light.webp" width="180" alt="An audiobook playing"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/shelf-listen-dark.webp"><img src="img/shelf-listen-light.webp" width="180" alt="A book read aloud with the player open"></picture>
 </p>
 
 </div>
