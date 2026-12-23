@@ -15,7 +15,7 @@ Private apps, open data and libraries from Germany. Free, no accounts, no ads, n
 
 </div>
 
-- **[Shelf](https://shlf.bid/)**: 6 million books to browse, and an [app](https://f-droid.org/packages/dev.tn3w.shelf/) to read and listen offline
+- **[Shelf](https://shlf.bid/)**: 15 million books to browse, and an [app](https://f-droid.org/packages/dev.tn3w.shelf/) to read and listen offline
 - **[iplore](https://ip.tn3w.dev/)**: location, operator and abuse data for any IP, from one offline file
 - **[uaid](https://ua.tn3w.dev/)**: recognise 4,600+ crawlers, browsers and devices by user agent
 - **[ProtonVPN-IPs](https://github.com/tn3w/ProtonVPN-IPs)**: every address ProtonVPN uses, daily
